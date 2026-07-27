@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# enrolled voice ids + consent records: local state, holds supplier names
+voices.json
+
+# working media + generated output
+in/
+out/
+work/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+!samples/.gitkeep
